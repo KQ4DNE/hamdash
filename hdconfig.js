@@ -158,7 +158,6 @@ const aIMG = [
 	"https://www.wpc.ncep.noaa.gov/noaa/noaa.gif",
 	"https://www.spc.noaa.gov/exper/mesoanalysis/activity_loop.gif",
 	"https://www.spc.noaa.gov/products/watch/validww.png",
-	"https://www.spc.noaa.gov/products/exper/day4-8/day48prob.gif",
 	"https://www.wpc.ncep.noaa.gov/threats/final/hazards_d3_7_contours.png",
 	"https://www.wpc.ncep.noaa.gov/qpf/fill_94qwbg.gif",
 	"https://forecast.weather.gov/wwamap/png/lwx.png",
@@ -167,7 +166,6 @@ const aIMG = [
     "https://www.wpc.ncep.noaa.gov/medr/9jhwbg_conus.gif",
     "https://www.cocorahs.org/Maps/GetMap.aspx?state=VA&county=FX&type=precip",
     "https://cdn.star.nesdis.noaa.gov/GOES16/ABI/CONUS/10/latest.jpg",
-
   ],
   [
     " ",
@@ -186,19 +184,22 @@ const aIMG = [
 
   ],
   [
-    "Tropical Outlook",
-    "https://www.nhc.noaa.gov/xgtwo/two_atl_2d0.png",
-    "https://www.nhc.noaa.gov/xgtwo/two_atl_7d0.png",
-    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/taw/Sandwich/1800x1080.jpg",	
-    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ga/Sandwich/1000x1000.jpg",
-    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/car/Sandwich/1000x1000.jpg",
-    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/eus/Sandwich/1000x1000.jpg",
+"Snow & Ice Outlook",
+    "https://www.weather.gov/images/lwx/winter/StormTotalSnowWeb1.jpg",
+    "https://www.weather.gov/images/lwx/winter/StormTotalIceWeb1.jpg",	  
+    "https://www.weather.gov/images/lwx/winter/SnowAmt90Prcntl.jpg",
+    "https://www.weather.gov/images/lwx/winter/SnowAmt10Prcntl.jpg",	
+    "https://www.weather.gov/images/lwx/winter/outlook/D3_WinterThreat.png",
+    "https://www.weather.gov/images/lwx/winter/outlook/D4_WinterThreat.png",
+    "https://www.weather.gov/images/lwx/winter/outlook/D5_WinterThreat.png",
+    "https://www.weather.gov/images/lwx/winter/outlook/D6_WinterThreat.png",
+    "https://www.weather.gov/images/lwx/winter/outlook/D7_WinterThreat.png",
+    "https://www.weather.gov/images/lwx/winter/ProbSnowGETr.jpg",
+    "https://www.weather.gov/images/lwx/winter/ProbSnowGE01.jpg",
+
   ],
   [
     "FFX Traffic",
-    "https://cctv.trafficview.org/thumbnail/VDOT_1025",
-    "https://cctv.trafficview.org/thumbnail/VDOT_1025",
-    "https://cctv.trafficview.org/thumbnail/VDOT_1435",
     "https://cctv.trafficview.org/thumbnail/VDOT_1450",
     "https://cctv.trafficview.org/thumbnail/VDOT_1713",
     "https://cctv.trafficview.org/thumbnail/VDOT_1710",
